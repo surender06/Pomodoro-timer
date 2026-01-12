@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Flow | Pomodoro Timer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Focus Flow</h1>
+        </header>
+
+        <main class="timer-container">
+            <div class="mode-switcher">
+                <button class="mode-btn active" data-mode="focus">Focus</button>
+                <button class="mode-btn" data-mode="short">Short Break</button>
+                <button class="mode-btn" data-mode="long">Long Break</button>
+            </div>
+
+            <div class="progress-ring">
+                <svg width="300" height="300">
+                    <circle class="progress-ring__circle-bg" stroke="white" stroke-width="8" fill="transparent" r="140"
+                        cx="150" cy="150" />
+                    <circle class="progress-ring__circle" stroke="var(--accent-color)" stroke-width="8"
+                        fill="transparent" r="140" cx="150" cy="150" />
+                </svg>
+                <div class="timer-display">
+                    <span id="time">25:00</span>
+                    <span id="status">FOCUS</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="toggle-btn" class="btn primary" aria-label="Start Timer">
+                    <i class="ph-fill ph-play"></i>
+                </button>
+                <button id="reset-btn" class="btn secondary" aria-label="Reset Timer">
+                    <i class="ph-bold ph-arrow-counter-clockwise"></i>
+                </button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
